@@ -124,11 +124,10 @@
 		<link href="https://en.wikipedia.org/wiki/Clarence_Manning" refines="#translator-7" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80030837.html" refines="#translator-7" rel="schema:sameAs"/>
 		<meta property="role" refines="#translator-7" scheme="marc:relators">trl</meta>
-		<dc:contributor id="artist">Ivan Shishkin</dc:contributor>
-		<meta property="file-as" refines="#artist">Shishkin, Ivan</meta>
-		<link href="https://en.wikipedia.org/wiki/Ivan_Shishkin" refines="#artist" rel="schema:sameAs"/>
-		<meta property="schema:alternateName" refines="#artist">Ivan Ivanovich Shishkin</meta>
+		<dc:contributor id="artist">Ivan Ivanovich Shishkin</dc:contributor>
+		<meta property="file-as" refines="#artist">Shishkin, Ivan Ivanovich</meta>
 		<meta property="alternate-script" refines="#artist">Ива́н Ива́нович Ши́шкин</meta>
+		<link href="https://en.wikipedia.org/wiki/Ivan_Shishkin" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n82119235.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">George Kennan</dc:contributor>
